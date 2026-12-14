@@ -1418,7 +1418,7 @@ pred_fig_legend_nrm <- ggpubr::get_legend(
 )
 geo_fig_legend_nrm <- ggpubr::get_legend(
   # create some space to the left of the legend
-  nrm_mass_fdiv_analysis_geo_plot + theme(legend.box.margin = margin(0, 0, 0, 0), legend.title.position = "top", legend.key.width = unit(10, 'mm')) + labs(color = "Standardised response")
+  nrm_mass_fdiv_analysis_geo_plot + theme(legend.box.margin = margin(0, 0, 0, 0), legend.title.position = "top", legend.key.width = unit(10, 'mm')) + labs(color = "Normalised response")
 )
 remove_x_scale_nrm =  scale_x_continuous(name = '', limits = c(-1, 1))
 
